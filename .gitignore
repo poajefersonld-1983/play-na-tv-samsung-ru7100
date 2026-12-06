@@ -1,0 +1,14 @@
+*.wgt
+*.p12
+*.pwd
+profiles.xml
+author-signature.xml
+signature1.xml
+.manifest.tmp
+.buildResult/
+.build/
+.sign/
+.package/
+.settings/
+node_modules/
+.DS_Store

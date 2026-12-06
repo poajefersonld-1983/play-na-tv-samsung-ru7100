@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:tizen="http://tizen.org/ns/widgets"
+        id="https://example.org/play-na-tv" version="1.0.3" viewmodes="fullscreen">
+  <name>Play na TV</name>
+  <description>Player independente para Mercado Play na Samsung RU7100 (Tizen 5.0).</description>
+  <content src="index.html"/>
+  <access origin="*" subdomains="true"/>
+  <tizen:application id="MpTvRu7100.Launcher" package="MpTvRu7100" required_version="5.0"/>
+  <tizen:profile name="tv-samsung"/>
+  <tizen:privilege name="http://tizen.org/privilege/internet"/>
+  <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+  <tizen:privilege name="http://developer.samsung.com/privilege/drmplay"/>
+  <tizen:allow-navigation>mercadolivre.com *.mercadolivre.com mercadolivre.com.br *.mercadolivre.com.br mercadolibre.com *.mercadolibre.com mercadopago.com *.mercadopago.com mercadopago.com.br *.mercadopago.com.br google.com *.google.com gstatic.com *.gstatic.com recaptcha.net *.recaptcha.net mlstatic.com *.mlstatic.com</tizen:allow-navigation>
+  <tizen:setting screen-orientation="landscape" hwkey-event="enable" pointing-device-support="enable"/>
+</widget>

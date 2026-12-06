@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Play na TV — Mercado Play</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="text/javascript" src="$WEBAPIS/webapis/webapis.js"></script>
+  <script type="text/javascript" src="polyfills.js"></script>
+  <script type="text/javascript" src="parser.js"></script>
+  <script type="text/javascript" src="player.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <object id="av-player" type="application/avplayer"></object>
+
+  <div id="app-shell">
+    <header id="topbar">
+      <div class="brand">
+        <span class="brand-badge">▶</span>
+        <span class="brand-name">Mercado Play</span>
+        <span class="brand-sub">RU7100</span>
+      </div>
+      <nav id="main-nav" aria-label="Categorias">
+        <button class="nav-btn focusable" data-nav="home">Início</button>
+        <button class="nav-btn focusable" data-nav="gratis">Grátis</button>
+        <button class="nav-btn focusable" data-nav="filmes">Filmes</button>
+        <button class="nav-btn focusable" data-nav="series">Séries</button>
+        <button class="nav-btn focusable" data-nav="infantil">Infantil</button>
+        <button class="nav-btn focusable" data-nav="buscar">Buscar</button>
+        <button class="nav-btn focusable" data-nav="conta">Conta</button>
+      </nav>
+      <div id="user-pill" class="user-pill">Visitante</div>
+    </header>
+
+    <main id="main-content">
+      <section id="view-browse" class="view active"></section>
+      <section id="view-search" class="view"></section>
+      <section id="view-detail" class="view"></section>
+      <section id="view-account" class="view"></section>
+    </main>
+
+    <div id="global-toast" class="toast hidden"></div>
+  </div>
+
+  <div id="player-overlay" class="player-overlay hidden">
+    <div id="subtitle-overlay" class="subtitle-overlay"></div>
+    <div id="player-loading" class="player-loading hidden">
+      <div class="spinner"></div>
+      <p id="player-status-text">Carregando...</p>
+      <div id="player-error-actions" class="player-error-actions hidden">
+        <button id="btn-error-login" class="btn-primary focusable">Entrar na conta</button>
+        <button id="btn-error-back" class="btn-secondary focusable">Voltar</button>
+      </div>
+    </div>
+
+    <div id="player-osd" class="player-osd">
+      <div class="osd-top">
+        <h2 id="osd-title">Título</h2>
+        <span id="osd-state" class="osd-badge">Reproduzindo</span>
+      </div>
+      <div class="osd-bottom">
+        <div class="osd-progress-row">
+          <span id="osd-time-cur">00:00</span>
+          <div class="osd-bar-bg">
+            <div id="osd-bar-fill" class="osd-bar-fill"></div>
+          </div>
+          <span id="osd-time-dur">00:00</span>
+        </div>
+        <div class="osd-controls">
+          <button id="osd-play" class="osd-btn focusable">Pausar</button>
+          <button id="osd-rew" class="osd-btn focusable">-30s</button>
+          <button id="osd-fwd" class="osd-btn focusable">+30s</button>
+          <button id="osd-audio" class="osd-btn focusable">Áudio</button>
+          <button id="osd-sub" class="osd-btn focusable">Legenda: Off</button>
+          <button id="osd-back" class="osd-btn focusable">Voltar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
